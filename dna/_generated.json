@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x56cffaefbd456c46"
+      "hash": "0x34596a0669617df6"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0xc6072876182e1516"
+      "hash": "0xf9a72eef153ac794"
     },
     {
       "path": "doc/de/guides/dna-guide.md",
